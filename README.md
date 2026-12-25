@@ -1,14 +1,3 @@
-
-# uibe-bigdata-labs__pycache__/
-*.py[cod]
-*.log
-*_log.txt
-.ipynb_checkpoints/
-学生包/
-student_package/
-*.zip
-*.npy
-
 # 大数据与人工智能 · 五次实验代码仓库
 
 对外经济贸易大学《大数据与人工智能》课程期末综合报告配套代码仓库。
@@ -65,12 +54,3 @@ student_package/
 - 代码中以 `_` 开头的文件多为实验过程中的算法模块或版本脚本（如 `_feat2.py` 为特征构造模块），并非临时文件。
 - 报告中的定量结果均由本仓库代码实际运行得到；随机种子、划分方式与评价指标详见报告对应章节。
 - 本仓库为课程作业用途，公开以供查验。
-
-numpy
-pandas
-scipy
-scikit-learn
-lightgbm
-Pillow
-openpyxl
-onnxruntime
